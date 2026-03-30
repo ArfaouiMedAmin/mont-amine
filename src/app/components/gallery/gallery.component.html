@@ -1,0 +1,15 @@
+<section class="gallery-section">
+  <div class="container">
+    <h2 class="section-title fade-in">Funny Times & Beautiful Memories</h2>
+    <p class="section-subtitle">A collection of our favorite moments.</p>
+    
+    <div class="gallery-grid">
+      @for (photo of photos; track photo.url) {
+        <div class="gallery-item glass-panel fade-in">
+          <img [src]="photo.url" [alt]="photo.title" onerror="if(this.src !== 'https://picsum.photos/500/500?random=1') this.src='https://picsum.photos/500/500?random=1';">
+          <div class="photo-caption">{{ photo.title }}</div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

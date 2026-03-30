@@ -1,0 +1,13 @@
+@if (memory) {
+  <div class="card glass-panel">
+    <div class="card-image">
+      <!-- Using user-provided local pictures from the public/pictures folder -->
+      <img [src]="resolvedImage" [alt]="memory.title" onerror="if(this.src !== 'https://picsum.photos/400/250?random=1') this.src='https://picsum.photos/400/250?random=1';">
+      <div class="date-badge">{{ memory.date }}</div>
+    </div>
+    <div class="card-body">
+      <h3>{{ memory.title }}</h3>
+      <p>{{ memory.description }}</p>
+    </div>
+  </div>
+}

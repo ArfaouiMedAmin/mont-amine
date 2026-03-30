@@ -1,0 +1,17 @@
+Add your own pictures into this folder! 
+
+For the Timeline:
+Make sure your images are named exactly as they appear in src/app/components/timeline/timeline.component.ts.
+For example:
+- memory-1.jpg
+- memory-2.jpg
+- memory-3.jpg
+
+For the Gallery:
+Make sure your images are named exactly as they appear in src/app/components/gallery/gallery.component.ts.
+For example:
+- funny1.jpg
+- funny2.jpg
+...etc.
+
+The app will pull these images automatically!

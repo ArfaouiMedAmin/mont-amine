@@ -1,0 +1,18 @@
+<section class="timeline-section">
+  <div class="container">
+    <h2 class="section-title fade-in">Our Journey</h2>
+    <div class="timeline">
+      <div class="timeline-line"></div>
+      
+      @for (memory of memories; track memory.id) {
+        <div class="timeline-item fade-in {{ memory.align }}">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <app-memory-card [memory]="memory"></app-memory-card>
+          </div>
+        </div>
+      }
+      
+    </div>
+  </div>
+</section>

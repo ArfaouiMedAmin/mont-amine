@@ -1,0 +1,66 @@
+.gallery-section {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: var(--color-primary);
+  text-shadow: 0 2px 10px rgba(255, 215, 0, 0.2);
+}
+
+.section-subtitle {
+  color: var(--color-text-muted);
+  margin-bottom: 60px;
+  font-size: 1.2rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 10px;
+  background: #fff; /* Polaroid feel */
+  transform: rotate(-2deg);
+  transition: transform 0.3s ease, z-index 0s;
+  cursor: pointer;
+}
+
+.gallery-item:nth-child(even) {
+  transform: rotate(3deg);
+}
+
+.gallery-item:nth-child(3n) {
+  transform: rotate(-4deg);
+}
+
+.gallery-item:hover {
+  transform: scale(1.1) rotate(0deg);
+  z-index: 10;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.photo-caption {
+  font-family: 'Shadows Into Light', cursive, var(--font-body); /* Added a handwriting vibe */
+  color: #333;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}

@@ -1,0 +1,21 @@
+<div id="youtube-player" style="position: absolute; width: 0; height: 0; opacity: 0; pointer-events: none;"></div>
+
+<div class="music-controls">
+  <button class="music-toggle-btn" (click)="toggleAudio()" [class.playing]="isPlaying">
+    @if (isPlaying) {
+      <span>⏸️ Stop Music</span>
+    } @else {
+      <span>▶️ Play Music</span>
+    }
+  </button>
+  
+  @if (isReady) {
+    <button class="music-toggle-btn" (click)="restartAudio()">
+      <span>🔄 Restart</span>
+    </button>
+  }
+</div>
+
+<app-hero></app-hero>
+<app-timeline></app-timeline>
+<app-gallery></app-gallery>
